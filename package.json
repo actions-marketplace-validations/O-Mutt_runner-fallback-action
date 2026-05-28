@@ -64,7 +64,7 @@
     "undici": "^6.24.0"
   },
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^3.0.1",
     "@actions/http-client": "^3.0.0"
   },
   "devDependencies": {
