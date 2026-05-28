@@ -23,7 +23,7 @@ jobs:
       # the immutable `vX.Y.Z` tag we re-point the floating major tag to
       # match. Only runs when a release was actually cut on this push.
       - if: ${{ steps.release.outputs.release_created }}
-        uses: actions/checkout@v6
+        uses: actions/checkout@v6.0.2
         with:
           fetch-depth: 0
 
